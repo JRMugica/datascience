@@ -1,0 +1,13 @@
+# Entorno para ejecutar los notebooks de apuntes/ en local o en Colab
+# Python 3.10 o superior
+
+numpy
+pandas>=2.0
+pyarrow                 # leer y escribir ficheros parquet
+matplotlib
+seaborn
+scikit-learn>=1.4
+scipy
+optuna                  # optimización bayesiana de hiperparámetros
+
+# Los notebooks de databricks/ se ejecutan en Databricks e instalan lo que necesitan (MLflow).
