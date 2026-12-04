@@ -38,9 +38,10 @@ El repositorio tiene dos partes:
 
 | Notebook | Tema |
 |---|---|
-| `00_setup` | Crea el catálogo, el esquema y las tablas de datos |
-| `01_experimentos_y_registro` | Experimentos con MLflow y registro del modelo en Unity Catalog |
-| `02_prediccion_por_lotes` | Predicción por lotes, evaluación en SQL y detección de data drift |
+| `00_setup` | Crea el catálogo, los esquemas y las tablas: histórico, pacientes nuevos y diagnósticos |
+| `01_experimentos_y_registro` | Experimentos con MLflow, umbral de decisión y registro del modelo en Unity Catalog |
+| `02_prediccion_por_lotes` | Predicción por lotes, evaluación en SQL y dashboard |
+| `03_puntuar_lotes` | Versión mínima de la predicción, para ejecutarla como job |
 
 ## Cómo empezar
 
