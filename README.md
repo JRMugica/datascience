@@ -34,6 +34,24 @@ El repositorio tiene dos partes:
 | `07_de_probabilidad_a_decision` | Calibración, umbral según el coste y capacidad limitada |
 | `08_incertidumbre_y_comparacion` | Intervalos con bootstrap, comparación de modelos y validación cruzada anidada |
 
+**`apuntes/03_feature_engineering`**
+
+| Notebook | Tema |
+|---|---|
+| `01_variables_categoricas` | Mapeo de categorías ordenadas, dummies y `OneHotEncoder` |
+| `02_missing_values` | Excluir o rellenar valores faltantes, `KNNImputer` y `SimpleImputer` |
+| `03_scaling` | Estandarización, normalización y escalado robusto; a qué modelos afecta |
+| `04_expand_by_periods` | Variables temporales por individuo: lags, ventanas, ratios y medias por categoría; uso de la clase `ExpandByPeriods` de `src` |
+
+**`apuntes/04_modelos`**
+
+| Notebook | Tema |
+|---|---|
+| `01_regresion_lineal` | Mínimos cuadrados, interpretación de coeficientes, Ridge, Lasso y Elastic Net con validación cruzada |
+| `02_regresion_logistica` | Función logística, odds y odds ratios, regularización con `C` |
+| `03_arboles_decision` | CART en regresión y clasificación, profundidad y poda, importancia de variables, extrapolación |
+| `04_linear_trees` | Árbol con un modelo lineal en cada hoja, implementado desde cero |
+
 **`databricks/`** (se ejecutan en orden)
 
 | Notebook | Tema |
@@ -56,5 +74,6 @@ El repositorio tiene dos partes:
 
 ```
 ├── apuntes/          # notebooks autocontenidos, por módulos (cada módulo con su img/)
+│   └── src/          # código reutilizable (clase ExpandByPeriods)
 └── databricks/       # serie MLOps en Databricks
 ```

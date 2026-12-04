@@ -11,3 +11,6 @@ scipy
 optuna                  # optimización bayesiana de hiperparámetros
 
 # Los notebooks de databricks/ se ejecutan en Databricks e instalan lo que necesitan (MLflow).
+
+# Tests del código de apuntes/src (pytest apuntes/src/tests)
+pytest
